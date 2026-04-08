@@ -11,9 +11,7 @@ import lombok.ToString;
 
 import java.time.LocalDateTime;
 
-/**
- *
- */
+
 
 @Embeddable
 @Getter @Setter @NoArgsConstructor @ToString
@@ -28,7 +26,6 @@ public class Audit {
     public void prePersist(){
         this.createdAt = LocalDateTime.now();
     }
-
 
     @PreUpdate
     public void preUpdated(){
